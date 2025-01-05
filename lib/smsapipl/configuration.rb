@@ -24,8 +24,9 @@ module Smsapipl
 
     def default_params
       {
-        test: '1',
-        encoding: 'utf-8'
+        test: '0',
+        encoding: 'utf-8',
+        format: 'json'
       }
     end
   end

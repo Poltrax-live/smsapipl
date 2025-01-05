@@ -6,6 +6,7 @@ require 'smsapipl/client'
 require 'smsapipl/configuration'
 require 'smsapipl/profile'
 require 'smsapipl/sms'
+require 'smsapipl/sms_template'
 
 module Smsapipl
   ERROR_MESSAGES = {
