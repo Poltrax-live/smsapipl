@@ -15,7 +15,7 @@ module Smsapipl
     def connection
       connection = Net::HTTP.new(uri, port)
       connection.use_ssl = true
-      connection.verify_mode = OpenSSL::SSL::VERIFY_NONE
+      connection.verify_mode = OpenSSL::SSL::VERIFY_PEER
 
       connection
     end
