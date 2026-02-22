@@ -13,7 +13,7 @@ Gem::Specification.new do |spec|
 
   spec.summary       = 'SMSAPI.pl Ruby client - version 2025'
   spec.description   = 'Wrapper for SMSAPI.pl.'
-  spec.homepage      = 'https://github.com/Poltrax.live/smsapipl'
+  spec.homepage      = 'https://github.com/Poltrax-live/smsapipl'
   spec.license       = 'MIT'
 
   spec.files         = `git ls-files -z`.split("\x0").reject { |f| f.match(%r{^(test|spec|features)/}) }

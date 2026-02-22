@@ -28,7 +28,7 @@ module Smsapipl
       end
 
       def connection
-        @connection ||= Smsapipl::Connection.new(api[:uri], api[:port]).connection
+        Smsapipl::Connection.new(api[:uri], api[:port]).connection
       end
 
       def get(path:, params:)
